@@ -13,4 +13,10 @@
 2. Spēlētājs spēlē un pelna punktus.
 3. Spēlētājs zaudē un tiek novirzīts uz galveno ekrānu.
 4. spēlētājs noklikšķina uz „vēlreiz”
+<h2 align="center">Vadība</h2>
 
+| darbība | taustiņš | rezultāts |
+| --- | --- | --- |
+| paātrinājums | peles kreisā poga | Automašīna pakāpeniski uzņem ātrumu. |
+| palēnināšanās | peles laba poga | Automašīna pakāpeniski samazina ātrumu. |
+| turbo paātrinājums | shift | Automašīnas ātrums strauji palielinās. |
