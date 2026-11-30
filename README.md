@@ -8,6 +8,7 @@
 <h2 align="center">Noteikumi</h2>
 <p>Spēlētāji pelna punktus atkarībā no veiktā attāluma; punktu skaitam nav noteikta ierobežojuma – spēles mērķis ir uzstādīt rekordu.</p>
 <p>Spēle ir bezgalīga, taču tajā ir iespējams zaudēt. Tiklīdz spēlētājs ietriecas šķērslī, spēle beidzas un parādās galvenais ekrāns, kurā redzams spēlētāja pašreizējais rezultāts, labākais rezultāts, kā arī poga jauna mēģinājuma sākšanai.</p>
+
 1. Spēlētājs ienāk spēlē un sāk spēlēt.
 2. Spēlētājs spēlē un pelna punktus.
 3. Spēlētājs zaudē un tiek novirzīts uz galveno ekrānu.
