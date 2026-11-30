@@ -17,6 +17,20 @@
 
 | darbība | taustiņš | rezultāts |
 | --- | --- | --- |
-| paātrinājums | peles kreisā poga | Automašīna pakāpeniski uzņem ātrumu. |
-| palēnināšanās | peles laba poga | Automašīna pakāpeniski samazina ātrumu. |
-| turbo paātrinājums | shift | Automašīnas ātrums strauji palielinās. |
+| paātrinājums | peles kreisā poga | Automašīna pakāpeniski uzņem ātrumu |
+| palēnināšanās | peles laba poga | Automašīna pakāpeniski samazina ātrumu |
+| turbo paātrinājums | shift | Automašīnas ātrums strauji palielinās |
+<h2 align="center">Spēles objekti un mehānikas</h2>
+
+| objekts | uzdevums | uzvedība |
+| --- | --- | --- |
+| ceļš | Automašīna brauc pa ceļu | savā ziņā kalpo kā spēlētāja maršruts |
+| automobiļu prese | šķērslis spēlētājam | Tas periodiski, regulāros intervālos, nolaižas līdz zemei; ja spēlētājs nokļūst zem preses, viņš zaudē. |
+| sprādzienbīstamas bumbas | šķērslis spēlētājam | Kad spēlētājs tam pieskaras, tas eksplodē, un spēlētājs zaudē. |
+
+1. pareizā ātruma izvēle, lai neuzskrietu bumbai
+2. aprēķinot laiku, kas nepieciešams, lai izietu zem preses
+3. turbo paātrinātāja iedarbināšana īstajā brīdī, lai pārvarētu šķērsli
+4. braukšana pa ceļu
+
+<p>Piemēram, kāds spēlētājs brauca ļoti ātri un ieraudzīja priekšā automašīnu presi; domādams, ka paspēs izbraukt cauri, viņš iebrauca apakšā tieši brīdī, kad tā nolaidās un saspieda automašīnu — spēlētājs zaudēja.</p>
