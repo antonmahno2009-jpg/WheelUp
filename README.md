@@ -6,3 +6,10 @@
 <p>Spēlē spēlētājam ar transportlīdzekli jāpārvar dažādi šķēršļi. Par uzdevumu izpildi tiek piešķirti punkti, savukārt neveiksmes gadījumā spēle jāsāk no paša sākuma.Mērķauditorija ir bērni un cilvēki, kuri vēlas īsināt laiku. Spēlei nav noteiktu beigu – tā ir bezgalīga.</p>
 <p>Es saglabāšu vadību un noteiktus šķēršļu elementus no oriģinālās spēles, taču mainīšu dizainu un vienkāršošu spēles mehāniku – konkrētāk, likvidējot kartē izvietotos turbo paātrinātājus, kas palielina spēlētāja ātrumu.</p>
 <h2 align="center">Noteikumi</h2>
+<p>Spēlētāji pelna punktus atkarībā no veiktā attāluma; punktu skaitam nav noteikta ierobežojuma – spēles mērķis ir uzstādīt rekordu.</p>
+<p>Spēle ir bezgalīga, taču tajā ir iespējams zaudēt. Tiklīdz spēlētājs ietriecas šķērslī, spēle beidzas un parādās galvenais ekrāns, kurā redzams spēlētāja pašreizējais rezultāts, labākais rezultāts, kā arī poga jauna mēģinājuma sākšanai.</p>
+1. Spēlētājs ienāk spēlē un sāk spēlēt.
+2. Spēlētājs spēlē un pelna punktus.
+3. Spēlētājs zaudē un tiek novirzīts uz galveno ekrānu.
+4. spēlētājs noklikšķina uz „vēlreiz”
+
