@@ -35,5 +35,6 @@
 
 <p>Piemēram, kāds spēlētājs brauca ļoti ātri un ieraudzīja priekšā automašīnu presi; domādams, ka paspēs izbraukt cauri, viņš iebrauca apakšā tieši brīdī, kad tā nolaidās un saspieda automašīnu — spēlētājs zaudēja.</p>
 <h2 align="center">Spēles ekrāna makets</h2>
-
-![digitāla skici](map1.png)
+<p align="center">
+  <img src="map1.png" alt="digitāla skici" width="400">
+</p>
