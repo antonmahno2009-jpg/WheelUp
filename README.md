@@ -24,7 +24,7 @@
 
 | objekts | uzdevums | uzvedība |
 | --- | --- | --- |
-| ceļš | Automašīna brauc pa ceļu | savā ziņā kalpo kā spēlētāja maršruts |
+| krāsains ceļš | ļaujot pārvietoties pa apli. | Kad spēlētājs, piemēram, pārbrauc tam pāri, tas nolaižas |
 | automobiļu prese | šķērslis spēlētājam | Tas periodiski, regulāros intervālos, nolaižas līdz zemei; ja spēlētājs nokļūst zem preses, viņš zaudē. |
 | sprādzienbīstamas bumbas | šķērslis spēlētājam | Kad spēlētājs tam pieskaras, tas eksplodē, un spēlētājs zaudē. |
 
@@ -34,3 +34,6 @@
 4. braukšana pa ceļu
 
 <p>Piemēram, kāds spēlētājs brauca ļoti ātri un ieraudzīja priekšā automašīnu presi; domādams, ka paspēs izbraukt cauri, viņš iebrauca apakšā tieši brīdī, kad tā nolaidās un saspieda automašīnu — spēlētājs zaudēja.</p>
+<h2 align="center">Spēles ekrāna makets</h2>
+
+![digitāla skici](map1.png)
